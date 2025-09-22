@@ -31,7 +31,7 @@ export default function Nav() {
             <div className="hidden md:absolute md:flex md:items-center md:justify-end md:inset-y-0 md:right-0">
               <span className="inline-flex rounded-md shadow">
                 <a
-                  href="https://github.com/boyney123/eventbridge-transformer"
+                  href="https://github.com/rubenjgarcia/jsonata-transformer-ui"
                   target="_blank"
                   className="inline-flex items-center px-4 py-2 border text-base font-medium rounded-md text-gray-200 border-yellow-500 hover:border-yellow-200 bg-transparent "
                   rel="noreferrer"
